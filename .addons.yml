@@ -2,22 +2,30 @@
 channel: beta
 addons:
   caddy-2:
-    repository: einschmidt/addon-caddy-2
+    repository: einschmidt/app-caddy-2
     target: caddy-2
-    image: ghcr.io/einschmidt/caddy-2/{arch}
+    image: ghcr.io/einschmidt/caddy-2
   yarr:
-    repository: einschmidt/addon-yarr
+    repository: einschmidt/app-yarr
     target: yarr
-    image: ghcr.io/einschmidt/yarr/{arch}
+    image: ghcr.io/einschmidt/yarr
   freshrss:
-    repository: einschmidt/addon-freshrss
+    repository: einschmidt/app-freshrss
     target: freshrss
-    image: ghcr.io/einschmidt/freshrss/{arch}
+    image: ghcr.io/einschmidt/freshrss
+  pocket-id:
+    repository: einschmidt/app-pocket-id
+    target: pocket-id
+    image: ghcr.io/einschmidt/pocket-id
+  authelia:
+    repository: einschmidt/app-authelia
+    target: authelia
+    image: ghcr.io/einschmidt/authelia
   fusion:
-    repository: einschmidt/addon-fusion
+    repository: einschmidt/app-fusion
     target: fusion
-    image: ghcr.io/einschmidt/fusion/{arch}
+    image: ghcr.io/einschmidt/fusion
   lldap:
-    repository: einschmidt/addon-lldap
+    repository: einschmidt/app-lldap
     target: lldap
-    image: ghcr.io/einschmidt/lldap/{arch}
+    image: ghcr.io/einschmidt/lldap

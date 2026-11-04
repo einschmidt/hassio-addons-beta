@@ -1,5 +1,5 @@
 name: Caddy 2
-version: 3.1.4
+version: 3.1.5
 slug: caddy-2
 description: Open source web and proxy server with automatic HTTPS
 url: https://github.com/einschmidt/app-caddy-2
@@ -43,4 +43,4 @@ environment:
 init: false
 breaking_versions:
 - 2.0.0
-image: ghcr.io/einschmidt/caddy-2/{arch}
+image: ghcr.io/einschmidt/caddy-2

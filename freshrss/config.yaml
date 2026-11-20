@@ -1,5 +1,5 @@
 name: FreshRSS
-version: 1.0.11
+version: 1.0.12
 slug: freshrss
 description: A free, self-hostable feed aggregator
 url: https://github.com/einschmidt/app-freshrss
@@ -27,4 +27,4 @@ schema:
   certfile: str
   keyfile: str
   base_url: str
-image: ghcr.io/einschmidt/freshrss/{arch}
+image: ghcr.io/einschmidt/freshrss
